@@ -1,33 +1,40 @@
 # 1.3 Multijet Turbocharger CAD
 
-3D turbocharger CAD model inspired by the **1.3 Multijet** engine, designed in Autodesk Fusion with careful attention to dimensions, geometry, and mechanical assembly rather than surface appearance alone.
+A 3D turbocharger model inspired by the 1.3 Multijet engine, designed in Autodesk Fusion with attention to dimensions, geometry, and mechanical assembly rather than surface appearance alone.
 
-> **Recommended for Fusion Users:** Download the native Autodesk Fusion assembly file (`turbo charger.f3d`) to keep the full assembly hierarchy and design structure intact. Individual `.step` files and the full `.step` assembly are also included for compatibility with other CAD software.
+<table>
+  <tr>
+    <td><img src="preview.jpeg" alt="Preview 1"></td>
+    <td><img src="preview2.jpeg" alt="Preview 2"></td>
+  </tr>
+  <tr>
+    <td><img src="preview3.jpeg" alt="Preview 3"></td>
+    <td><img src="preview4.jpeg" alt="Preview 4"></td>
+  </tr>
+</table>
 
-### Engineering & Design Focus
-* **Careful Dimensions & Geometry:** Modeled with close attention to part proportions, profiles, and mating geometry for clean assembly alignment.
-* **Functional Structure:** Built around mechanical components and sub-assemblies across both hot and cold sides.
-* **Flexible File Formats:** Includes native Fusion assembly, full STEP assembly, and individual STEP parts.
+## Overview
 
-### Previews
-![Preview 1](preview.jpeg)
-![Preview 2](preview2.jpeg)
-![Preview 3](preview3.jpeg)
-![Preview 4](preview4.jpeg)
+- Modeled with close attention to part proportions, profiles, and mating geometry
+- Built around mechanical components and sub-assemblies on both the hot and cold sides
+- Provided in native Fusion format as well as STEP for use in other CAD software
 
-### Included Files
-* **Native Fusion Assembly (`.f3d`) — Recommended**
-  * `turbo charger.f3d` — Complete Autodesk Fusion assembly file
-* **Full STEP Assembly (`.step`)**
-  * `turbo charger.step` — Full turbocharger assembly exported as STEP
-* **Individual STEP Parts (`.step`)**
-  * `cold side.step` — Cold-side assembly/component
-  * `compressor.step` — Compressor wheel/component
-  * `hot side.step` — Hot-side assembly/component
-  * `house.step` — Housing component
-  * `turbine.step` — Turbine wheel/component
-  * `clamp.step` — Retaining/mounting clamp
+> **Using Fusion?** Download `turbo charger.f3d` to keep the full assembly hierarchy and design structure intact.
 
-### Notes
-* Inspired by the 1.3 Multijet turbocharger layout and modeled in Autodesk Fusion.
-* Verify clearances, materials, and manufacturing tolerances for your specific application before fabrication or analysis.
+## Files
+
+| File | Description |
+|------|-------------|
+| [`turbo charger.f3d`](turbo%20charger.f3d) | Native Autodesk Fusion assembly (recommended) |
+| [`turbo charger.step`](turbo%20charger.step) | Full assembly, STEP format |
+| [`cold side.step`](cold%20side.step) | Cold-side assembly |
+| [`compressor.step`](compressor.step) | Compressor wheel |
+| [`hot side.step`](hot%20side.step) | Hot-side assembly |
+| [`house.step`](house.step) | Housing |
+| [`turbine.step`](turbine.step) | Turbine wheel |
+| [`clamp.step`](clamp.step) | Retaining / mounting clamp |
+
+## Notes
+
+- Inspired by the 1.3 Multijet turbocharger layout; not an official or manufacturer-supplied model.
+- Verify clearances, materials, and manufacturing tolerances for your specific application before fabrication or analysis.
