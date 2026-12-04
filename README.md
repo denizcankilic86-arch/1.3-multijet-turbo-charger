@@ -15,7 +15,7 @@
 ![Preview 3](preview3.jpeg)
 ![Preview 4](preview4.jpeg)
 
-### 📂 Included Files
+### Included Files
 * **Native Fusion Assembly (`.f3d`) — Recommended**
   * `turbo charger.f3d` — Complete Autodesk Fusion assembly file
 * **Full STEP Assembly (`.step`)**
@@ -28,6 +28,6 @@
   * `turbine.step` — Turbine wheel/component
   * `clamp.step` — Retaining/mounting clamp
 
-### 📝 Notes
+### Notes
 * Inspired by the 1.3 Multijet turbocharger layout and modeled in Autodesk Fusion.
 * Verify clearances, materials, and manufacturing tolerances for your specific application before fabrication or analysis.
