@@ -4,12 +4,12 @@
 
 > **Recommended for Fusion Users:** Download the native Autodesk Fusion assembly file (`turbo charger.f3d`) to keep the full assembly hierarchy and design structure intact. Individual `.step` files and the full `.step` assembly are also included for compatibility with other CAD software.
 
-### ⚙️ Engineering & Design Focus
+### Engineering & Design Focus
 * **Careful Dimensions & Geometry:** Modeled with close attention to part proportions, profiles, and mating geometry for clean assembly alignment.
 * **Functional Structure:** Built around mechanical components and sub-assemblies across both hot and cold sides.
 * **Flexible File Formats:** Includes native Fusion assembly, full STEP assembly, and individual STEP parts.
 
-### 📷 Previews
+### Previews
 ![Preview 1](preview.jpeg)
 ![Preview 2](preview2.jpeg)
 ![Preview 3](preview3.jpeg)
